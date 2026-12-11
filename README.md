@@ -162,6 +162,7 @@
 
 ### Finder
 
+- [DirDeck](https://dirdeck.com/en/) - Native file workspace with multi-pane tabs, nested bookmarks, fast local search, archive editing, File Mind Map, built-in image/PDF tools, Floating Files, and disk cleanup (7-day free trial).
 - [ForkLift](https://itunes.apple.com/us/app/forklift-file-manager-ftp/id412448059) - File Manager and FTP/SFTP/WebDAV/Amazon S3 client.
 - [Path Finder](http://www.cocoatech.com/pathfinder/) - A powerful dual-pane browser alternative to Finder.
 - [Pathly](https://pathly.sophinauta.com/) - Copy any file or folder path from Finder: full, directory, URL, or Git-relative.
